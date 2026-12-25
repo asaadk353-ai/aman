@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://cdn.jsdelivr.net https://static.cloudflareinsights.com 'sha256-xCrHU+d8nmCcE/LIQvWDUfKu9fbxQAtF76YXWDYtTXs=' 'sha256-TGb0xQe1DBOJQdCdafx+DEbZUNH308sOq9ds/MxF+Nc='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://tixjzxvujituzadqrbnb.supabase.co wss://tixjzxvujituzadqrbnb.supabase.co https://cloudflareinsights.com; frame-src 'none'; frame-ancestors 'none'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://cdn.jsdelivr.net https://static.cloudflareinsights.com 'sha256-xCrHU+d8nmCcE/LIQvWDUfKu9fbxQAtF76YXWDYtTXs=' 'sha256-gzIaLoSsNtmcvWq0ctJFpynqUgZPpcLSr5KV3dcxhvI='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://tixjzxvujituzadqrbnb.supabase.co wss://tixjzxvujituzadqrbnb.supabase.co https://cloudflareinsights.com; frame-src 'none'; frame-ancestors 'none'; form-action 'self'; manifest-src 'self'; worker-src 'self' blob:; upgrade-insecure-requests
   Strict-Transport-Security: max-age=63072000; includeSubDomains
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
